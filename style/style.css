@@ -6,7 +6,7 @@
 }
 
 body {
-    background-image: url('./link-tree/assets/Fundo-de-tela-de-alta-resolucao-para-desenvolvedores-1536x864.jpg');
+    background-image: url('../assets/fundo.jpg');
     background-repeat: no-repeat;       /* Evita que a imagem se repita */
     background-position: center center; /* Centraliza a imagem */
     background-size: cover;             /* Redimensiona para cobrir a área */
